@@ -15,9 +15,9 @@ If you need to authenticate with bearer auth, for example, for a cross-origin re
 ### Balance 
 you can use the Balance request to find the balance 
 
-Responce will return standard codes.
+Response will return standard codes.
 
-Responce Code `200: OK`
+Response Code `200: OK`
 {
     "object": "balance",
     "available": [
