@@ -17,7 +17,7 @@ you can use the Balance request to find the balance
 
 Responce will return standard codes.
 
-Responce Code '200: OK'
+Responce Code `200: OK`
 {
     "object": "balance",
     "available": [
