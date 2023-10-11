@@ -9,3 +9,34 @@
 ## How to Authenticate to the Stripe API 
 sample example 
 If you need to authenticate with bearer auth, for example, for a cross-origin request, use -H "Authorization: Bearer sk_test_51NzrLOKK0dKHmDULaTT2T7j6JeKsxHeuUNyLXX5F5pkIWHAnuiSh1NSxzKQtYmVzol542e2hXZdv8wxFQpDZlhY700De3ZlNj3" instead of -u sk_test_51NzrLOKK0dKHmDULaTT2T7j6JeKsxHeuUNyLXX5F5pkIWHAnuiSh1NSxzKQtYmVzol542e2hXZdv8wxFQpDZlhY700De3ZlNj3.
+
+
+
+### Balance 
+you can use the Balance request to find the balance 
+
+Responce will return standard codes.
+
+Responce Code '200: OK'
+{
+    "object": "balance",
+    "available": [
+        {
+            "amount": 0,
+            "currency": "usd",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ],
+    "livemode": false,
+    "pending": [
+        {
+            "amount": 0,
+            "currency": "usd",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ]
+}
